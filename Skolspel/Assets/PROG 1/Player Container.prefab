@@ -28,7 +28,7 @@ Transform:
   m_GameObject: {fileID: 302911550369469055}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.00000006130231, z: -5.31}
+  m_LocalPosition: {x: 0, y: 0, z: -5.31}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -182,6 +182,7 @@ GameObject:
   - component: {fileID: 2996530934918348857}
   - component: {fileID: 5353029417994669218}
   - component: {fileID: 7229135124387040867}
+  - component: {fileID: 2439371840316647203}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -275,7 +276,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::P1_PlayerMovement
   controls: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   speed: 10
-  smoothness: 10
+  acceleration: 10
+--- !u!114 &2439371840316647203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2716983609465381224}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae8f4d91cfb65894fb8ba5e695b900e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::P1_DoorInteraction
+  controls: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  mask:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!1 &5550157502610913341
 GameObject:
   m_ObjectHideFlags: 0
@@ -301,14 +318,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5550157502610913341}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.13458963, y: -0, z: -0, w: 0.99090147}
   m_LocalPosition: {x: 0, y: 1.74, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 145649332479214074}
   m_Father: {fileID: 2309795826530906704}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 15.47, y: 0, z: 0}
 --- !u!114 &6857522933138128279
 MonoBehaviour:
   m_ObjectHideFlags: 0

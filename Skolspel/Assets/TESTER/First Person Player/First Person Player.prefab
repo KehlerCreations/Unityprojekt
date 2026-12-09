@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2870677027532999627}
   - component: {fileID: 2019907884753777799}
   - component: {fileID: 3922091152577007134}
+  - component: {fileID: 8707918460033081151}
   m_Layer: 0
   m_Name: First Person Player
   m_TagString: Untagged
@@ -48,7 +49,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::T_PlayerMovement
   cameraTransform: {fileID: 3069485789074387780}
   controls: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  speed: 1
+  speed: 2
 --- !u!114 &3922091152577007134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65,6 +66,21 @@ MonoBehaviour:
   controls: {fileID: 1120369429361536294, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   bullet: {fileID: 7702073363299390174, guid: 4321b00a5f66d2f43829c3724b812bdf, type: 3}
   spawnOffset: {x: 0, y: 0, z: 0}
+--- !u!114 &8707918460033081151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 971415788072922265}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a6196eda23dbb64692e1b7144c567ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ActivateObject
+  controls: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  cameraTransform: {fileID: 3069485789074387780}
+  interactionDistance: 2
 --- !u!1 &6780604811911994712
 GameObject:
   m_ObjectHideFlags: 0
